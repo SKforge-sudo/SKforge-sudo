@@ -30,16 +30,26 @@ I build Android apps and Windows software under **SK Forge Studio**. My work spa
 
 ### Fair-play forensic tools
 
-**AEGIS X NG** and **MatchTrace** are post-match forensic scanners for competitive mobile-game tournaments. They are built and run by SK Forge Studio for the **404: INTO THE VOID** community.
+**AEGIS X NG** and **MatchTrace** are forensic scanners for Windows PCs and Android phones. They were built for post-match checks in competitive mobile-game tournaments and are run by SK Forge Studio for the **404: INTO THE VOID** community. They are not limited to gaming.
 
 | Tool | What it checks | Access |
 | :--- | :--- | :--- |
-| **AEGIS X NG** | Windows PCs and Android emulators after a match | Restricted · staff use only |
-| **MatchTrace** | Android phones after a match | Restricted · staff use only |
+| **AEGIS X NG** | Windows PCs and Android emulators | Restricted · staff use only |
+| **MatchTrace** | Android phones | Restricted · staff use only |
 
 > **Not for public use. Staff use only.**
 > Licensing is open only to government bodies, police investigation units and cyber-security departments.
 > The tools are not offered for download and their source is not public.
+
+#### Not only for gaming
+
+<p align="center">
+  <img src="assets/not-only-for-gaming.png" width="520" alt="Not only for gaming: tournament fair-play, which both tools are built and tuned for today; security triage of what ran, what was installed and what was switched off; authorised investigations by government, police investigation and cyber-security teams. Same terms for every use: consent, read-only, locked evidence.">
+</p>
+
+Both tools collect a general forensic record of a device: what ran, what was installed, downloaded and deleted, which protections were switched off, remote-access and debugging links, and network use. That record is useful well beyond tournaments, for example in security triage of a PC or phone and in authorised investigations.
+
+Two honest notes. The rules that produce the verdict are tuned for game cheating today, so for other work the evidence record is read by an investigator. And the terms are the same for every use: the consent screen, read-only, locked evidence.
 
 <p align="center">
   <img src="assets/how-a-check-works.png" width="520" alt="How a check works: 1 a one-time code from tournament staff, 2 the player reads what the scan reads and types YES, 3 a read-only scan on the device, 4 locked evidence with a seal saved on the device, 5 review by a person. A finding is not proof.">
