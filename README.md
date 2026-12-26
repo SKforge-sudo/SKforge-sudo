@@ -24,6 +24,22 @@ I build Android apps and Windows software under **SK Forge Studio**. My work spa
 | **S FX** | Windows x64 | [Software page](https://skforgestudio.com/app?slug=s-fx-f4f00471) · [Releases](https://github.com/SKforge-sudo/sk-forge-releases/releases/tag/s-fx-v1.10.7) |
 | **Shadow Tor** | Android · Release candidate | [Preview details](https://skforgestudio.com/app?slug=shadow-tor-vpn-preview-7fc7e4e4) · [Release notes](https://github.com/SKforge-sudo/sk-forge-releases/releases/tag/shadow-tor-v1.3.2-rc1) |
 
+### Fair-play forensic tools
+
+Post-match checks for competitive mobile-game tournaments, built and run by SK Forge Studio for the **404: INTO THE VOID** community.
+
+| Tool | What it checks | Access |
+| :--- | :--- | :--- |
+| **AEGIS X NG** | Windows PCs and Android emulators after a match | Restricted · staff use only |
+| **MatchTrace** | Android phones after a match | Restricted · staff use only |
+
+- A scan starts only with a one-time code from tournament staff, and only after the player types YES on a screen that lists what is read.
+- The checks are read-only: a scan changes no setting and deletes nothing but its own files.
+- The evidence is saved as a locked file with a seal. Only the fair-play team holds the key that opens it.
+- A finding is a reason to review, not proof of cheating.
+
+**Restricted. Not for public use. For authorised staff and investigators only.** These tools are not offered for download and their source is not public. Official information: [forensic.skforgestudio.com](https://forensic.skforgestudio.com)
+
 ### Development focus
 
 - **Android:** Kotlin, Jetpack Compose, Material 3 and CameraX.
