@@ -55,9 +55,19 @@ Two honest notes. The rules that produce the verdict are tuned for game cheating
   <img src="assets/how-a-check-works.png" width="520" alt="How a check works: 1 a one-time code from tournament staff, 2 the player reads what the scan reads and types YES, 3 a read-only scan on the device, 4 locked evidence with a seal saved on the device, 5 review by a person. A finding is not proof.">
 </p>
 
-#### Why is the source private?
+#### Why is it private, and why is it not on sale?
 
-If the checks were public, cheat makers would read them and change their tools to slip past. That is the only reason the source code and the detailed rules are private.
+<p align="center">
+  <img src="assets/why-it-is-private.png" width="520" alt="Why it is private and not on sale: if a copy gets out, anyone can take it apart and study the checks; cheat makers build a bypass; fair players lose the protection because a clean result would stop meaning anything. So: no public download, no public sale, staff use only.">
+</p>
+
+We state our problem plainly.
+
+- **Bypass.** If the checks were public, cheat makers would read them and change their tools to slip past.
+- **Leak.** Every copy that leaves our hands is a copy that can leak, and one leaked copy is enough for the checks to be studied.
+- **Result.** A check that can be slipped past protects nobody, and a clean result would stop meaning anything for honest players.
+
+That is why there is no public download, why the source is closed, and why the tools have not been sold to anyone so far. Licensing is open only to government bodies, police investigation units and cyber-security departments, under an agreement that keeps the copy under control.
 
 What a player needs in order to decide is public, here and on the screen before every scan: what a scan reads, what it never reads, where the result goes and who can open it. A scan does not start until the player has read that screen and typed YES.
 
